@@ -1,0 +1,12 @@
+# 本地工作记录
+/工作流.md
+
+# 制图产物
+/outputs/
+*.SLDPRT
+*.sldprt
+validation.json
+
+# 系统文件
+Thumbs.db
+.DS_Store
